@@ -1,0 +1,38 @@
+Gw2tree
+----------------------------------------------------------------------
+BACKEND:
+pg/
+├── backend/
+│   ├── gw2_server.py
+│   └── data/
+│   	├── achievements.json
+│   	├── categories.json
+│ 		├── categories_template.json
+│   	└── cache_timestamp.json
+├── frontend/
+│   ├── index.html
+│   └── static/
+│       ├── app.js
+│       ├── style.css
+│       └── script.js
+
+
+FRONTEND:
+tree of the website with categories and achievements.
+├── category level 1. Static list. list is given! at the top 2 rows with tab system. with spinners and colors
+│   ├── Category level 2. Static list. this can be 1 achievement or more with multiple tasks. to the left with spinners and colors
+│   	└── achievements with info on progression per achievement. shown in middle when clicking on level 2 category on the left.
+├── Right panel Seasonal Achievements
+│   └── achievements with info on progression per achievement.
+
+
+Element count in 5 files:
+File Name       | Current Main Elements | Minimum Main Elements
+----------------|---------------------|--------------------
+gw2_server.py   | 7                   | 7
+index.html      | 3                   | 3
+script.js       | 7                   | 7
+app.js          | 1                   | 1
+style.css       | 1                   | 1
+
+Static categories list level 1 & 2: Gw2categories

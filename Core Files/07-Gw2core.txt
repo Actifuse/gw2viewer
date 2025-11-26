@@ -1,0 +1,46 @@
+Gw2core Interaction Map
+List:
+
+1.Gw2root
+2.Gw2tree
+3.Gw2categories
+4.Gw2table
+5.Gw2commands
+6.Gw2process
+7.Gw2core
+
+1. Gw2root
+   - Static file defining project Objectives & Priorities.
+   - Always leading; used to guide creation and verification of all other files.
+
+2. Gw2tree
+   - Defines backend + frontend folder structure.
+   - Specifies current and minimum main-element counts per file.
+   - Ensures compliance of Code1 with Gw2root and Gw2categories.
+   - Validates that static templates (categories_template.json) exist in data/.
+
+3. Gw2categories
+   - Static list of Level 1 and Level 2 categories.
+   - Enforced in categories_template.json.
+   - Verified via API Key once during setup.
+   - Provides mapping for frontend panels and backend achievement retrieval.
+
+4. Gw2table
+   - Records the hierarchy and interaction loop of core files.
+   - Shows how Gw2root → Gw2tree → Gw2categories → Code1 are linked.
+
+5. Gw2commands
+   - Stores all commands for development, verification, and maintenance.
+   - Includes: Code1, Gw2code, Gw2data, Gw2fix, Gw2front, Gw2refresh, Gw2scan, Gw2server, Gw2table, Gw2tree, Gw2root, Gw2categories, Gw2core, Gw2process.
+   - Acts as reference and control panel for all operations.
+
+6. Gw2process
+   - Step-by-step workflow for the project.
+   - Guides loading of static categories, fetching achievements, caching, and frontend display.
+   - Ensures all backend and frontend operations follow Gw2core structure.
+
+Interaction Flow:
+Gw2root → Gw2tree → Gw2categories → Code1 → Frontend/Backend Operations
+   - Gw2commands manages execution, verification, and fixes.
+   - Gw2process provides the procedural map for all steps.
+   - Code1 files implement the actual backend/frontend logic based on Gw2core definitions.

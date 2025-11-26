@@ -1,0 +1,17 @@
+Commands / Function / Description
+
+Code1=  Refers to the full set of 9 project files (backend + frontend). Used with Gw2update Code1.
+Gw2code=  Retrieves last active code snapshot, lists objectives, summaries, and pending tasks.
+Gw2commands=  Displays this command table.
+Gw2data=  Loads all JSON data files, checks structure, validates element counts against Gw2tree.
+Gw2fix=  Attempts automatic repair of backend, frontend, or data files based on Gw2tree rules and last working snapshot.
+Gw2front=  Retrieves and checks all frontend files (index.html, app.js, script.js, style.css) against Gw2tree definitions.
+Gw2refresh=  Forces full resync of all files, rebuilds internal representation, fixes mismatches between stored and active files.
+Gw2scan=  Runs a full integrity scan: backend → frontend → data → folder structure → spinner/color logic → seasonal panel presence.
+Gw2server=  Calls the backend file gw2_server.py, checks structure, verifies endpoints, compares main-element count with Gw2tree.
+Gw2table=  Displays the table that stores descriptions for Gw2code, Code1, Gw2tree, and Gw2commands, acting as a reference for all code sets.
+Gw2tree=  Shows backend + frontend folder structure and the fixed minimum required main-element counts per file.
+Gw2root=  Project description with the Objectives & Priorities. 
+Gw2categories=  Displays the table of the Static list of categories level 1 & 2.
+Gw2core=  Displays the 5 core files (Gw2root, Gw2tree, Gw2categories, Gw2table, Gw2commands) that define the project environment.
+Gw2process=  Displays the step-by-step workflow for category loading, achievement retrieval, caching, and frontend display, fully aligned with Gw2core.

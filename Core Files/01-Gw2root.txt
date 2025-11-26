@@ -1,0 +1,47 @@
+Project:  GW2 Viewer
+
+Objectives / Priorities for the GW2 Achievements Viewer
+
+
+Project Objectives:
+
+1. Create a site with code that shows The status of achievements for a character in the game Guild Wars 2
+2. A structure that has a frontend and a backend
+3. A group of commands to help create, preserve and develop the system
+4. A concept that results in the AI Building the system and has no problem crossreferencing multiple files 
+5. Connect Gw2root with Gw2tree, Gw2commands and Gw2code
+5. A controle/health check for the core files (should have: Gw2tree, Gw2commands and Gw2code)
+
+Project Priorities:
+
+1. Accuracy with the latest GW2 info
+- All achievement and category data must reflect the current state from the GW2 API.
+- Categories/leafs should be verified with API info.
+- Incorrect or missing data should be flagged (e.g., red for failed verification).
+
+2. Fast loading of all aspects of the site
+- Lazy loading of achievement data per category/leaf.
+- Minimized backend calls and efficient frontend rendering.
+- Ability to show placeholders (blue) while waiting for data.
+
+3. Scalability / ease of future updates
+- Site structure should allow adding new categories, missions, or features with minimal edits.
+- Ideally, adding new info requires updating only on click.
+
+4. Fixed categories visibility
+- Always show level 1 and 2 categories, even if data has not been retrieved.
+- Use red for failed API verification and blue for loading.
+- Level 1 categories in top tabs, level 2 categories shown immediately on selection of level 1.
+
+5. Self-sustaining system
+- No maintenance required once the setup is complete.
+- Caching of API results (cache_timestamp.json) to reduce repeated calls.
+
+6. Frontend UX / feedback
+- Spinner or small animation to indicate loading data.
+- Floating panels for seasonal quests or special categories to the right.
+- Clear visual feedback for verified vs. unverified categories.
+- Small, clean display to handle large numbers of categories/leafs efficiently.
+- small icons to the left of the category or achievement
+- spinner small to the right of the category or achievement
+- use fallback icon if the specific doesn't exist

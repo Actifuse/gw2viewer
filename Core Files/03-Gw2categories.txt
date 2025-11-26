@@ -1,0 +1,298 @@
+Gw2categories
+
+
+"Daily":
+-- Daily Fractals 
+-- Daily Strike Mission 
+-- Daily End of Dragons 
+-- Daily Icebrood Saga 
+-- Daily Living World Season 4 
+-- Daily Living World Season 3 
+-- Daily Wizard's Vault Daily Objectives 
+  
+"Character Adventure Guide": 
+-- Adventure Guide: Volume One 
+-- Adventure Guide: Volume Two 
+-- Adventure Guide: Volume Three 
+-- Adventure Guide: Volume Four 
+-- Adventure Guide: Volume Five 
+  
+"Bonus Events":
+-- Extra Life Donation Drive 
+-- Player vs. Player Rush 
+ 
+"Story Journal":
+-- Visions of Eternity: Act 1
+-- Visions of Eternity: Act 2
+-- Absolution
+-- Repentance
+-- Godspawn
+-- Janthir Wilds: Act 1
+-- Janthir Wilds: Act 2
+-- The Midnight King
+-- The Realm of Dreams
+-- Through the Veil
+-- Secrets of the Obscure: Act 1
+-- Secrets of the Obscure: Act 2
+-- Secrets of the Obscure: Act 3
+-- What ies Within
+-- Delve into the Haze
+-- End of Dragons: Interlude
+-- End of Dragons: Act 1
+-- End of Dragons: Act 2
+-- End of Dragons: Act 3
+-- End of Dragons: Act 4
+-- End of Dragons: Act 5
+-- Champions
+-- Jornag Rising
+-- No Quarter
+-- Visions of the Past: Steel and Fire
+-- Shadow in the Ice
+-- Whisper in the Dark
+-- Prologue: Bound by Blood
+-- War Eternal
+-- All or Nothing
+-- A star to Guide Us
+-- Long Live the Lich
+-- A bug in the System
+-- Daybreak
+-- Path of Fire: Act 1
+-- Path of Fire: Act 2
+-- Path of Fire: Act 3
+-- One Path Ends
+-- Flashpoint
+-- The Head of the Snake
+-- A Crack in the Ice
+-- Rising Flames
+-- Out of the Shadows
+-- Heart of Thorns: Act 1
+-- Heart of Thorns: Act 2
+-- Heart of Thorns: Act 3
+-- Heart of Thorns: Act 4
+-- Point of No Return
+-- Seds of Truth
+-- Tangled Paths
+-- Echoes of the Past
+-- The Dragon's Reach, Part 2
+-- The Dragon's Reach, Part 1
+-- Entanglement
+-- Gates of Maguuma
+-- The Battle for Lion's Arch
+-- Escape from Lion's Arch
+-- The Nightmare is Over
+-- The Nightmares Within
+-- Tower of Nightmares
+-- Emissary Vorpp's Field Assistant
+-- Clockwork Chaos
+-- Sky Pirates
+-- Flame and Frost
+ 
+"General":
+-- Dungeons 
+-- Twilight Arbor Aetherpath
+-- The Silverwastes
+-- Dry Top
+-- Slayer
+-- Hero
+-- Tradesman
+-- Explorer
+-- Fashion
+-- Weapon Master
+-- Community
+-- Hall of Monuments
+-- Jumping Puzzles
+-- Mastery Insights
+-- Rift Hunting
+-- Dragonstorm
+-- Drakkar
+-- The Shatterer
+-- Tripple Trouble
+-- Tequatl
+-- Bosses
+-- Sunken Treasure Hunter
+ 
+"World vs World":
+-- Weekly World vs. World
+-- World vs. World 
+-- Edge of the Mists
+-- World vs. World Warclaw
+-- World vs. World Collections
+ 
+"Visions of Eternity":
+-- Castora 
+-- Shipwreck Strand
+-- Starlit Weald
+-- Renown Hearts
+-- Castoran Culture
+-- Weekly Rift Hunting
+-- Mastery Insights 
+ 
+"Janthir Wilds":
+-- Janthir
+-- Lowland Shore
+-- Janthir Syntri
+-- Mistburned Barrens
+-- Bava Nisos
+-- Convergences: Mount Balrior
+-- Weekly Rift Hunting
+-- Janthir Side Stories
+-- Legendary Spear: Klobjarne Geirr
+-- Renown Hearts
+-- Mastery Insights 
+ 
+"Secrets of the Obscure":
+-- Horn of Maguuma 
+-- Mastery Insights
+-- Skywatch Archipelago
+-- Amnytas
+-- The Wizard's Tower
+-- Inner Nayos: Heitor's Territory
+-- Inner Nayos: Nyedra Surrounds
+-- Inner Nayos: Citadel of Zakiros
+-- Weekly Rift Hunting
+-- Convergence: Outer Nayos
+ 
+"End of Dragons":
+-- Cantha
+-- Seitung Province
+-- New Keineng City
+-- The Echovald Wilds
+-- Dragon's End
+-- Arborstone
+-- Fishing
+-- Mastery Insights
+-- Specializations
+-- The Legendary Facets of Aurene
+ 
+"Path of Fire":
+-- Crystal Oasis 
+-- Desert Highlands 
+-- Elon Riverlands
+-- The Desolation
+-- Domain of Vabbi
+-- Crystal Desert
+-- Mastery Insights
+-- Specializations 
+ 
+"Heart of Thorns":
+-- Verdant Brink 
+-- Auric Basin 
+-- Tangled Depths
+-- Dragon's Stand
+-- Mastery Insights
+-- Specializations 
+ 
+"Side Stories":
+-- Decade of the Dragons 
+-- The Wizard's Vault
+-- Current Events
+-- Knight of the Thorns
+-- Work Hard for Now
+-- Conservation of Magic
+-- Justice of the Blade
+-- Anomalous Occurences
+-- Transfer Chaser
+-- Portal Panic
+-- Roller Beetle Racing
+-- Return to the Gates of Maguuma and Entanglement
+-- Return to the Dragon's Reach
+-- Return to Echoes of the Past and Tangled Paths
+-- Return to Seeds of Truth and Point of No Return
+-- Return to Out of the Shadows
+-- Return to Rising Flames
+-- Return to A Crack in the Ice
+-- Return to the Head of the Snake
+-- Return to Flashpoint
+-- Return to One Path Ends
+-- The Origins of Madness
+-- Revenge of the Marionette
+-- Return to Daybreak
+-- Return to A Bug in the System
+-- Return to Long Live the Lich
+-- Return to A Star to Guide Us
+-- Return to All or Nothing
+-- Return to War Eternal
+-- Return to Bound by Blood
+-- Return to  Whisper in the Dark
+-- Return to Shadow in the Ice
+-- Return to Steel and Fire
+-- Return to No Quarter
+-- Return to Jormag Rising
+-- Return to Champions
+ 
+"Player vs Player":
+-- PvP Season 
+-- Forest of Niflhel 
+-- Legacy of Foefire
+-- Revenge of the Capricorn
+-- Battle of Kyhlo
+-- Temple of the Silent Storm
+-- Battle of Champion's Dusk
+-- Spirit Watch
+-- Skyhammer
+-- Djinn's Dominion
+-- Eternal Coliseum
+-- Sunjiang Backstreets
+-- Year of the Ascension Part I
+-- Year of the Ascension Part II
+-- Year of the Ascension Part III
+-- Year of the Ascension Part IV
+-- PvP Conqueror
+-- Profession Chievements
+-- PvP Champion Series
+-- Legacy PvP Seasons
+-- Sanctum Sprint
+-- Crab Toss
+-- Keg Brawl
+-- Southsun Survival
+-- Belcher's Bluff
+ 
+"Raids":
+-- Mount Balrior
+-- The Key of Ahdashim 
+-- Mythwright Gambit 
+-- Hall of Chains
+-- Bastion of the Penitent
+-- Stronghold of the Faithful
+-- Salvation Pass
+-- Spirit Vale
+ 
+"Fractals of the Mists":
+-- Weekly Fractals
+-- Fractals of the Mist
+-- Nightmare Fractal
+-- Shattered Observatory Fractal
+-- Sunqua Peak Fractal
+-- Silent Surf Fractal
+-- Lonely Tower Fractal
+-- Kinfall Fractal
+-- Incursive Investigation
+ 
+"Collections":
+-- Basic Collections 
+-- Rare Collections 
+-- Specialization Collections
+-- Legendary  Weapons
+-- Legendary  Backpacks
+-- Legendary  Armor
+-- Legendary  Trinkets
+-- Festival Collections
+-- Black Lion Collections
+ 
+"Strike Missions":
+-- Screts of the Obscure 
+-- End of Dragons 
+ 
+"Historical":
+-- Meta-Event Rush
+-- Champion Rush
+-- Lunar Good Year
+-- Dragon Bash
+-- Festival of the Four Winds
+-- Crown Pavilion
+-- Shadow of the Mad King
+-- Shadow of the Mad King
+-- Lunatic wardrobe
+-- The Wonderous Workshop of Toymaker Tixx
+-- Winter's Presence
+-- Retired Achievements

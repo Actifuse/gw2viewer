@@ -1,0 +1,67 @@
+Gw2process – GW2 Achievements Viewer Workflow
+
+Step 1 – Load Static Categories (Gw2categories)
+1. Read categories_template.json from data/ folder.
+2. Load Level 1 & Level 2 categories.
+3. Verify each category exists via API Key (once during setup/validation).
+4. Store mapping internally for backend reference:
+   Level 1 Category → [Level 2 Categories]
+
+Step 2 – Serve Categories to Frontend
+1. Endpoint /api/categories returns Level 1 → Level 2 mapping.
+2. Frontend:
+   - Level 1 categories → top tabs (always visible).
+   - Level 2 categories → left panel (always visible).
+3. Status colors:
+   - Blue → loading
+   - Red → failed API verification
+   - Green → verified
+
+Step 3 – Retrieve Achievements Dynamically
+1. When a Level 2 category is selected:
+   - Backend uses static mapping to confirm category.
+   - Fetch achievements from achievements.json or GW2 API for that category.
+2. Merge character progression from /characters/{CHARACTER_NAME}/achievements.
+3. Return JSON for frontend:
+   {
+     "name": <level2_category_name>,
+     "achievements": [
+         {"id": <id>, "name": <name>, "description": <desc>,
+          "requirement": <req>, "points": <points>, "progress": <current>, "done": <bool>}
+     ]
+   }
+
+Step 4 – Cache Management
+1. Cache file: cache_timestamp.json.
+2. Rules:
+   - Expire after 24 hours.
+   - Refresh when cache expired or missing.
+3. Cached items:
+   - Achievement progress
+   - API responses for repeated requests
+4. Use @lru_cache in backend for temporary memory caching.
+
+Step 5 – Serve Static Files
+1. Frontend files: index.html, app.js, script.js, style.css.
+2. Backend routes:
+   - / → index.html
+   - /static/<file> → static assets
+   - /data/<file> → JSON data files
+
+Step 6 – Frontend Display
+1. Level 1 & Level 2 categories → static tabs/panels.
+2. Achievements → dynamically loaded in middle panel.
+3. Seasonal achievements → right panel, dynamic.
+4. Spinner indicators:
+   - Left: icon for category/achievement
+   - Right: spinner for loading
+5. Visual verification:
+   - Blue → loading
+   - Red → failed
+   - Green → verified
+
+Step 7 – Update / Refresh
+1. Use commands: Gw2refresh, Gw2fix, Gw2scan to:
+   - Re-sync files
+   - Validate element counts vs Gw2tree
+   - Correct mismatches between static template and backend/frontend files
