@@ -1,0 +1,21 @@
+# Core Files
+Gw2root.txt=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/Core%20Files/01-Gw2root.txt
+Gw2tree.txt=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/Core%20Files/02-Gw2tree.txt
+Gw2categories.txt=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/Core%20Files/03-Gw2categories.txt
+Gw2table.txt=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/Core%20Files/04-Gw2table.txt
+Gw2commands.txt=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/Core%20Files/05-Gw2commands.txt
+Gw2process.txt=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/Core%20Files/06-Gw2process.txt
+Gw2core.txt=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/Core%20Files/07-Gw2core.txt
+
+# Backend / Data
+achievements.json=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/backend/data/achievements.json
+cache_timestamp.json=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/backend/data/cache_timestamp.json
+categories.json=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/backend/data/categories.json
+categories_template.json=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/backend/data/categories_template.json
+gw2_server.py=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/backend/gw2_server.py
+
+# Frontend
+index.html=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/frontend/index.html
+app.js=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/frontend/static/app.js
+script.js=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/frontend/static/script.js
+style.css=https://raw.githubusercontent.com/Actifuse/gw2viewer/main/frontend/static/style.css
